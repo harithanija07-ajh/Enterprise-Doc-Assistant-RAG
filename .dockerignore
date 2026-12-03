@@ -1,0 +1,11 @@
+.venv
+__pycache__
+*.pyc
+.git
+.env
+.vscode
+data
+vectorstore
+mlflow.db
+mlartifacts
+mlruns
